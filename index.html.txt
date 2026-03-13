@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>E Seva Kendra Bibwewadi Pune | PAN Card Aadhar RTE | Tasmay Enterprises</title>
+
+<meta name="description" content="Tasmay Enterprises - Computer & Online Services Center in Bibwewadi Pune. PAN Card, Aadhar Update, RTE Admission, Government Forms.">
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f5f5f5;
+}
+
+header{
+background:#0a2a66;
+color:white;
+padding:25px;
+text-align:center;
+}
+
+nav{
+background:#ff7a00;
+padding:12px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+padding:60px;
+text-align:center;
+background:white;
+}
+
+.hero h1{
+color:#0a2a66;
+}
+
+.services{
+padding:40px;
+text-align:center;
+}
+
+.service-box{
+display:inline-block;
+width:220px;
+background:white;
+padding:20px;
+margin:10px;
+border-radius:8px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.about{
+background:white;
+padding:40px;
+text-align:center;
+}
+
+.contact{
+background:#0a2a66;
+color:white;
+padding:40px;
+text-align:center;
+}
+
+footer{
+background:#000;
+color:white;
+text-align:center;
+padding:10px;
+}
+
+button{
+background:#ff7a00;
+color:white;
+border:none;
+padding:12px 25px;
+font-size:16px;
+border-radius:5px;
+cursor:pointer;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Tasmay Enterprises</h1>
+<p>Computer & Online Services Center – Bibwewadi Pune</p>
+
+</header>
+
+<nav>
+
+<a href="#">Home</a>
+<a href="#services">Services</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+
+</nav>
+
+<section class="hero">
+
+<h1>Fast • Trusted • Secure Online Services</h1>
+
+<p>PAN Card | Aadhar Update | RTE Admission | Govt Forms</p>
+
+<a href="tel:09075209539">
+<button>Call Now</button>
+</a>
+
+</section>
+
+<section class="services" id="services">
+
+<h2>Our Services</h2>
+
+<div class="service-box">
+<h3>PAN Card</h3>
+<p>New PAN Card Apply & Correction</p>
+</div>
+
+<div class="service-box">
+<h3>Aadhar Update</h3>
+<p>Mobile Number & Address Update</p>
+</div>
+
+<div class="service-box">
+<h3>RTE Admission</h3>
+<p>RTE School Admission Form</p>
+</div>
+
+<div class="service-box">
+<h3>Govt Forms</h3>
+<p>All Government Online Forms</p>
+</div>
+
+<div class="service-box">
+<h3>Marksheet</h3>
+<p>10th / 12th Duplicate Marksheet</p>
+</div>
+
+</section>
+
+<section class="about" id="about">
+
+<h2>About Us</h2>
+
+<p>
+Tasmay Enterprises is a trusted Computer and Online Service Center located in Bibwewadi Pune.
+We provide fast and reliable government and digital services including PAN card application,
+Aadhar updates, RTE admission forms and online document services.
+</p>
+
+</section>
+
+<section class="contact" id="contact">
+
+<h2>Contact Us</h2>
+
+<p>📍 Bibwewadi Pune</p>
+<p>📞 09075209539</p>
+<p>⏰ 10:00 AM – 10:00 PM</p>
+
+<iframe 
+src="https://www.google.com/maps?q=Bibwewadi%20Pune&output=embed"
+width="100%" height="300" style="border:0;">
+</iframe>
+
+</section>
+
+<footer>
+
+<p>© 2026 Tasmay Enterprises | All Rights Reserved</p>
+
+</footer>
+
+<a class="whatsapp" href="https://wa.me/919075209539">
+WhatsApp
+</a>
+
+</body>
+</html>
